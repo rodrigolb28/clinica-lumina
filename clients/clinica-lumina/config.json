@@ -1,0 +1,252 @@
+{
+  "schemaType": "Dentist",
+  "demoNote": "Site modelo para demonstração comercial (número de WhatsApp fictício).",
+  "seo": {
+    "lang": "pt-BR",
+    "title": "Lumina Odontologia — Botafogo, Rio de Janeiro",
+    "description": "Odontologia clínica, estética e harmonização facial em Botafogo. Atendimento com hora marcada e agendamento direto pelo WhatsApp.",
+    "siteUrl": "https://rodrigolb28.github.io/clinica-lumina"
+  },
+  "theme": {
+    "mode": "light",
+    "bg": "#F4F2EC",
+    "bgAlt": "#EAE6DC",
+    "surface": "#FAF8F4",
+    "ink": "#161614",
+    "inkSoft": "#4B4942",
+    "muted": "#6B685F",
+    "line": "#D3CEC1",
+    "accent": "#2C3A34",
+    "accentContrast": "#F4F2EC",
+    "wa": "#1B6B40",
+    "waHover": "#145432",
+    "waInk": "#FFFFFF",
+    "fontDisplay": "'Instrument Serif', Georgia, serif",
+    "fontBody": "'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif",
+    "fontMono": "'IBM Plex Mono', ui-monospace, monospace",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap",
+    "radius": "3px"
+  },
+  "brand": {
+    "wordmark": "Lumina",
+    "name": "Clínica Lumina"
+  },
+  "contact": {
+    "whatsapp": "5521999990000",
+    "phoneDisplay": "(21) 99999-0000",
+    "street": "Rua Voluntários da Pátria, 190, sala 604",
+    "neighborhood": "Botafogo",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "postalCode": "22270-010",
+    "addressNote": "A quatro minutos do metrô Botafogo, com estacionamento rotativo no prédio.",
+    "mapsUrl": "https://maps.google.com/?q=Rua+Voluntarios+da+Patria+190+Botafogo+Rio+de+Janeiro",
+    "instagramHandle": "@clinicalumina.rj",
+    "instagramUrl": "https://instagram.com/",
+    "ratingValue": "4.9",
+    "reviewCount": "184",
+    "priceRange": "$$"
+  },
+  "hours": {
+    "timezone": "America/Sao_Paulo",
+    "openLabel": "Aberto agora",
+    "closedLabel": "Fechado agora",
+    "note": "Mensagens enviadas fora do expediente são respondidas logo no início do dia útil seguinte.",
+    "schedule": {
+      "1": ["08:30", "19:00"],
+      "2": ["08:30", "19:00"],
+      "3": ["08:30", "19:00"],
+      "4": ["08:30", "19:00"],
+      "5": ["08:30", "18:30"],
+      "6": ["09:00", "13:00"]
+    },
+    "display": [
+      { "label": "Segunda a quinta", "time": "08:30 – 19:00", "days": [1, 2, 3, 4] },
+      { "label": "Sexta-feira", "time": "08:30 – 18:30", "days": [5] },
+      { "label": "Sábado", "time": "09:00 – 13:00", "days": [6] },
+      { "label": "Domingo", "time": "Fechado", "days": [0] }
+    ]
+  },
+  "images": {
+    "hero": {
+      "src": "assets/hero.webp",
+      "alt": "Recepção da Clínica Lumina com balcão de travertino, madeira clara e luz natural",
+      "width": 1344,
+      "height": 756
+    },
+    "specialist": {
+      "src": "assets/specialist.webp",
+      "alt": "Dra. Camila Mendes em retrato natural no consultório",
+      "width": 864,
+      "height": 1152
+    },
+    "care": {
+      "src": "assets/care.webp",
+      "alt": "Sala clínica em tons claros com luz natural e cadeira ergonômica",
+      "width": 1024,
+      "height": 768
+    }
+  },
+  "header": {
+    "ctaLabel": "WhatsApp",
+    "waMessage": "Olá! Vim pelo site da Clínica Lumina e quero consultar horários disponíveis."
+  },
+  "hero": {
+    "metaLine": "Odontologia clínica e estética · Botafogo, RJ",
+    "title": "Odontologia feita com tempo e naturalidade.",
+    "titleEmphasis": "naturalidade.",
+    "subtitle": "Consultas com hora marcada, planejamento digital antes de qualquer procedimento e resposta direta da recepção pelo WhatsApp.",
+    "primaryCta": "Agendar no WhatsApp",
+    "secondaryCta": "Montar mensagem",
+    "waMessage": "Olá! Vim pelo site da Clínica Lumina e gostaria de agendar uma avaliação.",
+    "imageCaption": "Recepção · Rua Voluntários da Pátria, Botafogo"
+  },
+  "manifesto": {
+    "meta": [
+      { "label": "Desde", "value": "2018 em Botafogo" },
+      { "label": "Google", "value": "4,9 de 5 (184 avaliações)" },
+      { "label": "Atendimento", "value": "Particular, com nota fiscal" }
+    ],
+    "text": "Um consultório pequeno de propósito. Preferimos atender poucos pacientes por turno para explicar cada etapa com clareza e devolver o sorriso sem exageros."
+  },
+  "services": {
+    "label": "Tratamentos",
+    "title": "O que fazemos na clínica",
+    "items": [
+      {
+        "name": "Avaliação e check-up digital",
+        "description": "Exame clínico completo com câmera intraoral e plano de cuidado explicado em linguagem simples.",
+        "meta": "45 min",
+        "ctaLabel": "Agendar",
+        "waMessage": "Olá! Quero agendar uma avaliação inicial na Clínica Lumina."
+      },
+      {
+        "name": "Profilaxia e limpeza",
+        "description": "Remoção de tártaro e biofilme com ultrassom aquecido e orientação preventiva.",
+        "meta": "40 min",
+        "ctaLabel": "Agendar",
+        "waMessage": "Olá! Gostaria de marcar uma limpeza dental."
+      },
+      {
+        "name": "Clareamento supervisionado",
+        "description": "Protocolo combinado em consultório e caseiro com controle prévio de sensibilidade.",
+        "meta": "2+ sessões",
+        "ctaLabel": "Consultar",
+        "waMessage": "Olá! Quero saber como funciona o clareamento dental."
+      },
+      {
+        "name": "Facetas e lentes em resina",
+        "description": "Ajustes discretos de cor e formato preservando a estrutura original dos dentes.",
+        "meta": "Estudo digital",
+        "ctaLabel": "Consultar",
+        "waMessage": "Olá! Tenho interesse em avaliar facetas em resina."
+      },
+      {
+        "name": "Alinhadores transparentes",
+        "description": "Ortodontia removível planejada por escaneamento 3D, sem moldagem tradicional.",
+        "meta": "Sob avaliação",
+        "ctaLabel": "Consultar",
+        "waMessage": "Olá! Quero informações sobre alinhadores transparentes."
+      },
+      {
+        "name": "Harmonização facial",
+        "description": "Intervenções sutis para suavizar linhas de expressão mantendo os traços naturais.",
+        "meta": "Individual",
+        "ctaLabel": "Consultar",
+        "waMessage": "Olá! Gostaria de conversar sobre avaliação de harmonização facial."
+      }
+    ]
+  },
+  "builder": {
+    "label": "Pré-agendamento",
+    "title": "Deixe sua mensagem pronta",
+    "subtitle": "Escolha o assunto e o período que funcionam melhor. O botão abre direto a conversa com nossa recepção.",
+    "services": [
+      "Avaliação inicial",
+      "Limpeza",
+      "Clareamento",
+      "Facetas em resina",
+      "Alinhadores",
+      "Harmonização facial"
+    ],
+    "periods": [
+      "Manhã",
+      "Tarde",
+      "Sábado",
+      "Próximo horário livre"
+    ],
+    "greetingPrefix": "Olá, Clínica Lumina!",
+    "nameLabel": "Seu nome (opcional)",
+    "namePlaceholder": "Ex.: Ana Paula",
+    "slipTitle": "Ficha para envio",
+    "ctaLabel": "Abrir no WhatsApp",
+    "footnote": "Nenhum dado fica salvo neste site."
+  },
+  "about": {
+    "label": "A clínica",
+    "title": "Atendimento direto com quem acompanha o seu caso",
+    "bio": "A Lumina é conduzida pela Dra. Camila Mendes junto a uma equipe enxuta. Cada consulta reserva tempo suficiente para ouvir histórico, responder dúvidas e montar um orçamento transparente antes de começar qualquer tratamento.",
+    "primaryCaption": "Dra. Camila Mendes · CRO-RJ 48.210 (ilustrativo)",
+    "roomCaption": "Sala de atendimento com luz natural",
+    "credentials": [
+      "Especialização em Dentística Estética e Reabilitação Oral",
+      "Escaneamento intraoral 3D na própria sala de avaliação",
+      "Protocolo de conforto para pacientes com sensibilidade ou ansiedade",
+      "Nota fiscal completa para pedido de reembolso no plano"
+    ],
+    "ctaLabel": "Falar com a recepção",
+    "waMessage": "Olá! Gostaria de tirar uma dúvida com a equipe da Clínica Lumina."
+  },
+  "testimonials": {
+    "title": "Quem já passou por aqui",
+    "items": [
+      {
+        "quote": "Sempre adiei dentista por receio. Aqui fui atendida no horário, tudo foi explicado antes e o clareamento ficou bem natural.",
+        "author": "Mariana S.",
+        "detail": "Clareamento · desde 2024"
+      },
+      {
+        "quote": "Mandei mensagem pelo WhatsApp na segunda de manhã e consegui horário no sábado. Consultório calmo e sem aquela pressa.",
+        "author": "Rafael T.",
+        "detail": "Limpeza e check-up"
+      },
+      {
+        "quote": "Ver o estudo digital antes das facetas em resina tirou toda a dúvida. Fiz o ajuste exato que eu queria.",
+        "author": "Beatriz L.",
+        "detail": "Estética dental · 2025"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Dúvidas comuns",
+    "note": "Se quiser perguntar algo específico sobre seu caso, chame direto no WhatsApp.",
+    "items": [
+      {
+        "question": "Vocês passam valores pelo WhatsApp?",
+        "answer": "Sim, enviamos uma faixa de referência para procedimentos simples. O orçamento exato é fechado na avaliação presencial, depois de examinar os dentes."
+      },
+      {
+        "question": "Atendem convênio odontológico?",
+        "answer": "O atendimento é particular. Emitimos nota fiscal e relatório técnico para quem solicita reembolso no plano."
+      },
+      {
+        "question": "Como funciona se eu precisar remarcar?",
+        "answer": "Basta avisar pelo WhatsApp com pelo menos 12 horas de antecedência que ajustamos a data sem custo."
+      },
+      {
+        "question": "Clareamento dá sensibilidade?",
+        "answer": "Avaliamos esmalte e gengiva antes de começar e ajustamos a concentração do gel junto com dessensibilizantes."
+      },
+      {
+        "question": "Onde estacionar perto?",
+        "answer": "Há estacionamento rotativo no próprio prédio da Voluntários da Pátria, 190, além do metrô Botafogo a poucos minutos a pé."
+      }
+    ]
+  },
+  "location": {
+    "title": "Onde estamos"
+  },
+  "footer": {
+    "note": "© 2026 Clínica Lumina · Demo de site estático sem CRUD"
+  }
+}

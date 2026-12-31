@@ -1,0 +1,167 @@
+{
+  "schemaType": "Barbershop",
+  "demoNote": "Demo 2 · Mesmo esqueleto editorial adaptado para outro nicho (Barbearia).",
+  "seo": {
+    "lang": "pt-BR",
+    "title": "Barbearia Nobre — Copacabana, Rio de Janeiro",
+    "description": "Corte masculino, barba na navalha com toalha quente e hora marcada em Copacabana. Reserve direto pelo WhatsApp.",
+    "siteUrl": "https://rodrigolb28.github.io/clinica-lumina/barbearia"
+  },
+  "theme": {
+    "mode": "dark",
+    "bg": "#111110",
+    "bgAlt": "#181715",
+    "surface": "#1F1E1B",
+    "ink": "#ECE7DD",
+    "inkSoft": "#BDB6A9",
+    "muted": "#948D81",
+    "line": "#2E2C27",
+    "accent": "#C97E4D",
+    "accentContrast": "#111110",
+    "wa": "#1E7345",
+    "waHover": "#175C36",
+    "waInk": "#FFFFFF",
+    "fontDisplay": "'Instrument Serif', Georgia, serif",
+    "fontBody": "'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif",
+    "fontMono": "'IBM Plex Mono', ui-monospace, monospace",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap",
+    "radius": "3px"
+  },
+  "brand": {
+    "wordmark": "Nobre",
+    "name": "Barbearia Nobre"
+  },
+  "contact": {
+    "whatsapp": "5521988880000",
+    "phoneDisplay": "(21) 98888-0000",
+    "street": "Rua Barata Ribeiro, 420, loja B",
+    "neighborhood": "Copacabana",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "postalCode": "22040-002",
+    "addressNote": "Perto da estação Siqueira Campos.",
+    "mapsUrl": "https://maps.google.com/?q=Rua+Barata+Ribeiro+420+Copacabana+Rio+de+Janeiro",
+    "instagramHandle": "@barbearianobre.rj",
+    "instagramUrl": "https://instagram.com/",
+    "ratingValue": "4.8",
+    "reviewCount": "267",
+    "priceRange": "$$"
+  },
+  "hours": {
+    "timezone": "America/Sao_Paulo",
+    "openLabel": "Aberto agora",
+    "closedLabel": "Fechado agora",
+    "note": "Sábados costumam fechar agenda cedo. Vale avisar antes.",
+    "schedule": {
+      "2": ["09:30", "20:00"],
+      "3": ["09:30", "20:00"],
+      "4": ["09:30", "20:00"],
+      "5": ["09:30", "20:00"],
+      "6": ["09:00", "18:00"]
+    },
+    "display": [
+      { "label": "Terça a sexta", "time": "09:30 – 20:00", "days": [2, 3, 4, 5] },
+      { "label": "Sábado", "time": "09:00 – 18:00", "days": [6] },
+      { "label": "Domingo e segunda", "time": "Fechado", "days": [0, 1] }
+    ]
+  },
+  "images": {},
+  "header": {
+    "ctaLabel": "WhatsApp",
+    "waMessage": "Olá! Quero reservar um horário na Barbearia Nobre."
+  },
+  "hero": {
+    "metaLine": "Barbearia clássica · Copacabana, RJ",
+    "title": "Corte na tesoura, navalha e hora marcada.",
+    "titleEmphasis": "hora marcada.",
+    "subtitle": "Sem fila de espera e sem aplicativo. Escolha o serviço abaixo e combine direto na bancada pelo WhatsApp.",
+    "primaryCta": "Reservar no WhatsApp",
+    "secondaryCta": "Montar reserva",
+    "waMessage": "Olá, Barbearia Nobre! Quero ver os horários livres.",
+    "imageCaption": "Espaço para foto real da barbearia (16:9)"
+  },
+  "manifesto": {
+    "meta": [
+      { "label": "Desde", "value": "2019 em Copacabana" },
+      { "label": "Google", "value": "4,8 de 5 (267 avaliações)" },
+      { "label": "Pagamento", "value": "Pix, débito e crédito" }
+    ],
+    "text": "Duas cadeiras, toalha quente e horário respeitado. Você entra na hora combinada e sai com o corte certo para o seu cabelo."
+  },
+  "services": {
+    "label": "Serviços",
+    "title": "Preços e tempos",
+    "items": [
+      {
+        "name": "Corte masculino",
+        "description": "Lavagem, corte na tesoura ou máquina e finalização com pomada fosca.",
+        "meta": "R$ 75 · 45 min",
+        "ctaLabel": "Reservar",
+        "waMessage": "Olá! Quero reservar Corte masculino (R$ 75)."
+      },
+      {
+        "name": "Barba com toalha quente",
+        "description": "Vapor quente, navalha descartável, óleo vegetal e loção pós-barba.",
+        "meta": "R$ 55 · 30 min",
+        "ctaLabel": "Reservar",
+        "waMessage": "Olá! Quero reservar Barba com toalha quente (R$ 55)."
+      },
+      {
+        "name": "Corte e barba",
+        "description": "Combo completo em um único horário.",
+        "meta": "R$ 115 · 75 min",
+        "ctaLabel": "Reservar",
+        "waMessage": "Olá! Quero reservar o combo Corte e barba (R$ 115)."
+      }
+    ]
+  },
+  "builder": {
+    "label": "Reserva rápida",
+    "title": "Monte sua reserva",
+    "subtitle": "Selecione o serviço e o melhor turno para abrir o WhatsApp com o pedido pronto.",
+    "services": ["Corte masculino", "Barba", "Corte e barba", "Acabamento"],
+    "periods": ["Manhã", "Tarde", "Fim do dia", "Sábado"],
+    "greetingPrefix": "Fala, Barbearia Nobre!",
+    "nameLabel": "Seu nome (opcional)",
+    "namePlaceholder": "Ex.: Lucas",
+    "slipTitle": "Resumo do pedido",
+    "ctaLabel": "Confirmar no WhatsApp",
+    "footnote": "Sem cadastro nem senha."
+  },
+  "about": {
+    "label": "A casa",
+    "title": "Ofício simples, feito direito",
+    "bio": "Abrimos na Barata Ribeiro com foco em corte clássico, degradê limpo e atendimento pontual.",
+    "primaryCaption": "Foto vertical da equipe (3:4)",
+    "roomCaption": "Foto da bancada (4:3)",
+    "credentials": [
+      "Lâminas descartáveis e esterilização a cada cliente",
+      "Atendimento com hora marcada de terça a sábado",
+      "Café passado na hora na recepção"
+    ],
+    "ctaLabel": "Chamar no WhatsApp",
+    "waMessage": "Fala, Barbearia Nobre! Quero tirar uma dúvida."
+  },
+  "testimonials": {
+    "title": "Clientes da casa",
+    "items": [
+      { "quote": "Pontualidade difícil de achar hoje em dia. Corte sempre acertado.", "author": "Thiago M.", "detail": "Cliente mensal" },
+      { "quote": "Barba na toalha quente salva a semana. Combinar pelo WhatsApp resolve em um minuto.", "author": "Bruno C.", "detail": "Corte e barba" },
+      { "quote": "Sem música alta nem fila. Vale o preço.", "author": "Diego A.", "detail": "Corte masculino" }
+    ]
+  },
+  "faq": {
+    "title": "Dúvidas rápidas",
+    "note": "Para encaixe no mesmo dia, mande mensagem direto.",
+    "items": [
+      { "question": "Atendem sem hora marcada?", "answer": "Priorizamos quem reservou pelo WhatsApp, mas se houver janela no dia atendemos na hora." },
+      { "question": "Aceitam Pix e cartão?", "answer": "Sim, Pix, débito, crédito e dinheiro." }
+    ]
+  },
+  "location": {
+    "title": "Onde estamos"
+  },
+  "footer": {
+    "note": "© 2026 Barbearia Nobre · Demo multi-nicho"
+  }
+}

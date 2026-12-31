@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="{{LANG}}" style="color-scheme: {{COLOR_SCHEME}};">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}" />
+  <meta name="theme-color" content="{{THEME_COLOR}}" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{{TITLE}}" />
+  <meta property="og:description" content="{{DESCRIPTION}}" />
+  {{OG_IMAGE_TAG}}
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="{{GOOGLE_FONTS_URL}}" rel="stylesheet" />
+
+  <style>
+{{THEME_CSS}}
+  </style>
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+{{JSON_LD}}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+
+  {{DEMO_BANNER}}
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="wordmark" href="#topo" aria-label="{{BRAND_NAME}}">
+        <span class="wordmark__name">{{BRAND_WORDMARK}}</span>
+        <span class="wordmark__loc">{{BRAND_LOCATION}}</span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#agendar">Agendar</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--wa btn--sm" href="{{HEADER_WA_HREF}}" target="_blank" rel="noopener noreferrer">
+          {{HEADER_CTA}} <span aria-hidden="true">&#8599;</span>
+        </a>
+        <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Asymmetric Editorial Hero + Full-Width Clean Photo -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-headline-col">
+            <p class="mono-meta">{{HERO_META}}</p>
+            <h1>{{HERO_TITLE_HTML}}</h1>
+          </div>
+
+          <div class="hero-aside">
+            <p class="hero-subtitle">{{HERO_SUBTITLE}}</p>
+            <div class="hero-actions">
+              <a class="btn btn--wa" href="{{HERO_WA_HREF}}" target="_blank" rel="noopener noreferrer">
+                {{HERO_PRIMARY_CTA}} <span aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="inline-link" href="#agendar">
+                {{HERO_SECONDARY_CTA}} <span aria-hidden="true">&#8595;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <div class="hero-frame">
+            {{HERO_VISUAL}}
+          </div>
+          <figcaption class="hero-caption">
+            <span>{{HERO_CAPTION}}</span>
+            <span class="live-status" data-live-status aria-live="polite">Consulte o horário</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Asymmetric 30/70 Editorial Intro -->
+    <section class="band band--rule">
+      <div class="container manifesto-grid">
+        <dl class="manifesto-meta">
+          {{MANIFESTO_META_HTML}}
+        </dl>
+        <p class="manifesto-text">{{MANIFESTO_TEXT}}</p>
+      </div>
+    </section>
+
+    <!-- Zero-Card Service Index -->
+    <section class="band band--rule" id="servicos">
+      <div class="container">
+        <div class="index-head">
+          <span class="mono-label">{{SERVICES_LABEL}}</span>
+          <h2>{{SERVICES_TITLE}}</h2>
+        </div>
+
+        <ul class="service-list">
+          {{SERVICES_HTML}}
+        </ul>
+      </div>
+    </section>
+
+    <!-- Clean Editorial Pre-Scheduling Slip (Zero-CRUD) -->
+    <section class="band band--alt" id="agendar">
+      <div class="container builder-grid">
+        <div class="builder-controls">
+          <span class="mono-label">{{BUILDER_LABEL}}</span>
+          <h2>{{BUILDER_TITLE}}</h2>
+          <p class="builder-subtitle">{{BUILDER_SUBTITLE}}</p>
+
+          <fieldset class="builder-group">
+            <legend>Assunto</legend>
+            <div class="option-grid">
+              {{SERVICE_CHIPS}}
+            </div>
+          </fieldset>
+
+          <fieldset class="builder-group">
+            <legend>Período</legend>
+            <div class="option-grid">
+              {{PERIOD_CHIPS}}
+            </div>
+          </fieldset>
+
+          <div class="builder-group">
+            <label class="builder-legend" for="builder-name">{{BUILDER_NAME_LABEL}}</label>
+            <input id="builder-name" class="builder-input" type="text" maxlength="60" placeholder="{{BUILDER_NAME_PLACEHOLDER}}" autocomplete="given-name" />
+          </div>
+        </div>
+
+        <aside class="slip" aria-label="Prévia da mensagem para WhatsApp">
+          <div class="slip__head">
+            <span>{{BUILDER_SLIP_TITLE}}</span>
+            <time id="wa-preview-time">agora</time>
+          </div>
+          <p class="slip__message" id="wa-preview-text" aria-live="polite"></p>
+          <div class="slip__footer">
+            <a id="wa-builder-cta" class="btn btn--wa btn--block" href="{{HERO_WA_HREF}}" target="_blank" rel="noopener noreferrer">
+              {{BUILDER_CTA}} <span aria-hidden="true">&#8599;</span>
+            </a>
+            <p class="slip__note">{{BUILDER_FOOTNOTE}}</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Non-Overlapping 2-Photo Editorial Story -->
+    <section class="band band--rule band--defer" id="sobre">
+      <div class="container about-grid">
+        <figure class="about-primary">
+          <div class="about-frame-primary">
+            {{ABOUT_VISUAL_PRIMARY}}
+          </div>
+          <figcaption class="caption-line">{{ABOUT_PRIMARY_CAPTION}}</figcaption>
+        </figure>
+
+        <div class="about-right">
+          <span class="mono-label">{{ABOUT_LABEL}}</span>
+          <h2>{{ABOUT_TITLE}}</h2>
+          <p class="about-bio">{{ABOUT_BIO}}</p>
+
+          <ul class="credential-lines">
+            {{ABOUT_CREDENTIALS}}
+          </ul>
+
+          <a class="inline-link inline-link--spaced" href="{{ABOUT_WA_HREF}}" target="_blank" rel="noopener noreferrer">
+            {{ABOUT_CTA}} <span aria-hidden="true">&#8599;</span>
+          </a>
+
+          <figure class="about-secondary">
+            <div class="about-frame-secondary">
+              {{ABOUT_VISUAL_SECONDARY}}
+            </div>
+            <figcaption class="caption-line">{{ABOUT_ROOM_CAPTION}}</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Borderless Editorial Quotes -->
+    <section class="band band--rule band--defer" id="depoimentos">
+      <div class="container">
+        <div class="quotes-head">
+          <h2>{{TESTIMONIALS_TITLE}}</h2>
+          <p class="mono-meta"><strong>{{TESTIMONIALS_SCORE}}</strong> {{TESTIMONIALS_COUNT}}</p>
+        </div>
+        <div class="quotes-grid">
+          {{TESTIMONIALS_HTML}}
+        </div>
+      </div>
+    </section>
+
+    <!-- Hairline FAQ Accordion -->
+    <section class="band band--alt band--defer" id="duvidas" aria-labelledby="faq-heading">
+      <div class="container faq-grid">
+        <div class="faq-head">
+          <h2 id="faq-heading">{{FAQ_TITLE}}</h2>
+          <p>{{FAQ_NOTE}}</p>
+          <a class="inline-link inline-link--spaced" href="{{HERO_WA_HREF}}" target="_blank" rel="noopener noreferrer">
+            Perguntar no WhatsApp <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+        <div class="faq-list">
+          {{FAQ_HTML}}
+        </div>
+      </div>
+    </section>
+
+    <!-- Unified Location, Contact & Hours Band -->
+    <section class="band band--rule band--defer" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-main">
+          <h2>{{LOCATION_TITLE}}</h2>
+
+          <dl class="contact-list">
+            <div class="contact-row">
+              <dt>Endereço</dt>
+              <dd>
+                <span>{{ADDRESS_LINE}}<br />{{ADDRESS_CITY}}</span>
+                <small>{{ADDRESS_NOTE}}</small>
+                <a class="inline-link" href="{{MAPS_URL}}" target="_blank" rel="noopener noreferrer">Abrir no Google Maps <span aria-hidden="true">&#8599;</span></a>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt>WhatsApp</dt>
+              <dd>
+                <a class="contact-link" href="{{HERO_WA_HREF}}" target="_blank" rel="noopener noreferrer">{{PHONE_DISPLAY}}</a>
+                <small>Atendimento direto no horário comercial</small>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt>Instagram</dt>
+              <dd>
+                <a class="contact-link" href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener noreferrer">{{INSTAGRAM_HANDLE}}</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="contact-hours">
+          <div class="hours-head">
+            <span class="mono-label">Horários</span>
+            <span class="live-status" data-live-status aria-live="polite">Consulte o horário</span>
+          </div>
+          <dl class="hours-list">
+            {{HOURS_HTML}}
+          </dl>
+          <p class="hours-note">{{HOURS_NOTE}}</p>
+          <a class="btn btn--wa btn--block hours-cta" href="{{HERO_WA_HREF}}" target="_blank" rel="noopener noreferrer">
+            Agendar pelo WhatsApp <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>{{BRAND_NAME}} &middot; {{BRAND_LOCATION}}</span>
+      <span>{{FOOTER_NOTE}}</span>
+    </div>
+  </footer>
+
+  <!-- Flat Mobile Sticky Bar -->
+  <div class="mobile-bar" role="region" aria-label="Ações rápidas">
+    <a class="mobile-bar__btn mobile-bar__btn--maps" href="{{MAPS_URL}}" target="_blank" rel="noopener noreferrer">
+      Mapa
+    </a>
+    <a class="mobile-bar__btn mobile-bar__btn--wa" href="{{HERO_WA_HREF}}" target="_blank" rel="noopener noreferrer">
+      WhatsApp <span aria-hidden="true">&#8599;</span>
+    </a>
+  </div>
+
+  <script id="site-config" type="application/json">{{RUNTIME_JSON}}</script>
+  <script src="app.js" defer></script>
+</body>
+</html>
