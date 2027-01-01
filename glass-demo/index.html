@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="pt-BR" style="color-scheme: dark;">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Aura Studio · Pilates e Recovery em Ipanema</title>
+  <meta name="description" content="Pilates clínico em aparelhos, liberação miofascial e massoterapia em Ipanema, Rio de Janeiro. Sessões com hora marcada e agendamento direto pelo WhatsApp." />
+  <meta name="theme-color" content="#0b1326" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aura Studio · Pilates e Recovery em Ipanema" />
+  <meta property="og:description" content="Demo Atmospheric Glass mobile-first sem backend, com pré-agendamento direto pelo WhatsApp." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+
+  <!-- Static luminous atmospheric canvas (60fps mobile scroll, WCAG 2.2.2 safe) -->
+  <div class="ambient-canvas" aria-hidden="true"></div>
+
+  <div class="demo-bar" role="note">
+    Demo Atmospheric Glass · WhatsApp fictício
+  </div>
+
+  <!-- Floating sticky glass header -->
+  <header class="glass-header-wrap">
+    <div class="container">
+      <div class="glass-header">
+        <a class="brand" href="#topo" aria-label="Aura Studio, início">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7a5 5 0 0 1 5 5"></path>
+              <circle cx="12" cy="12" r="2"></circle>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Aura Studio</span>
+            <span class="brand__loc">Ipanema, RJ</span>
+          </span>
+        </a>
+
+        <nav class="header-nav" aria-label="Navegação principal">
+          <a href="#servicos">Sessões</a>
+          <a href="#agendar">Agendar</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a href="#contato">Local</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn--ghost btn--sm" id="btn-open-plans">Horários</button>
+          <a class="btn btn--primary btn--sm" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer">
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Hero Glass Bento -->
+    <section class="hero" id="topo">
+      <div class="container hero-bento">
+        <div class="glass-elevated hero-lens">
+          <div class="status-pill">
+            <span class="status-dot" data-status-dot aria-hidden="true"></span>
+            <span data-live-status aria-live="polite">Seg a Sex · 07h às 20h</span>
+          </div>
+
+          <h1 class="hero-title">Corpo leve, ritmo calmo, sem pressa.</h1>
+          <p class="hero-lead">
+            Pilates clínico em aparelhos, liberação miofascial e drenagem manual no coração de Ipanema. Turmas reduzidas, atenção individual e agendamento direto no WhatsApp.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn--primary" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener noreferrer">
+              Agendar pelo WhatsApp
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="#agendar">Montar mensagem</a>
+          </div>
+        </div>
+
+        <div class="metric-grid" aria-label="Destaques do estúdio">
+          <div class="glass-card metric-card">
+            <span class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 7v5l3 2"></path>
+              </svg>
+            </span>
+            <span class="metric-value">50 min</span>
+            <span class="metric-label">Sessão individual ou dupla</span>
+          </div>
+
+          <div class="glass-card metric-card">
+            <span class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6-4.4-4.3 6.1-.9z"></path>
+              </svg>
+            </span>
+            <span class="metric-value">4,9 &#9733;</span>
+            <span class="metric-label">148 avaliações no Google</span>
+          </div>
+
+          <div class="glass-card metric-card">
+            <span class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </span>
+            <span class="metric-value">Ipanema</span>
+            <span class="metric-label">3 min do metrô Gen. Osório</span>
+          </div>
+
+          <div class="glass-card metric-card">
+            <span class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="17" rx="3"></rect>
+                <path d="M16 2v4"></path>
+                <path d="M8 2v4"></path>
+                <path d="M3 10h18"></path>
+              </svg>
+            </span>
+            <span class="metric-value">07h–20h</span>
+            <span class="metric-label">Seg a Sex · Sáb até 14h</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sessões & Rituais -->
+    <section class="section" id="servicos" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Sessões e rituais</span>
+          <h2 id="services-heading">Escolha o cuidado ideal para o seu momento</h2>
+        </div>
+
+        <div class="glass-card sessions-panel">
+          <ul class="session-list">
+            <li>
+              <a class="session-row" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Quero%20saber%20sobre%20Pilates%20Cl%C3%ADnico%20em%20Aparelhos." target="_blank" rel="noopener noreferrer">
+                <span class="session-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 17h16"></path>
+                    <path d="M7 17v-5a5 5 0 0 1 10 0v5"></path>
+                    <path d="M12 3v4"></path>
+                  </svg>
+                </span>
+                <span class="session-main">
+                  <span class="session-title">Pilates Clínico em Aparelhos</span>
+                  <span class="session-desc">Mobilidade, força profunda e alinhamento postural com acompanhamento fisioterapêutico.</span>
+                </span>
+                <span class="session-meta">50 min · Individual ou dupla</span>
+                <span class="session-action">Consultar &#8599;</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="session-row" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Quero%20saber%20sobre%20Libera%C3%A7%C3%A3o%20Miofascial%20e%20Recovery." target="_blank" rel="noopener noreferrer">
+                <span class="session-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 12h-4l-3 7-6-14-3 7H2"></path>
+                  </svg>
+                </span>
+                <span class="session-main">
+                  <span class="session-title">Liberação Miofascial &amp; Recovery</span>
+                  <span class="session-desc">Alívio de pontos de tensão, fadiga pós-treino e sobrecarga cervical ou lombar.</span>
+                </span>
+                <span class="session-meta">50 min · Pós-treino ou tensão</span>
+                <span class="session-action">Consultar &#8599;</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="session-row" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Quero%20saber%20sobre%20Drenagem%20Linf%C3%A1tica%20Manual." target="_blank" rel="noopener noreferrer">
+                <span class="session-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2.7C12 2.7 5 10.4 5 15a7 7 0 0 0 14 0c0-4.6-7-12.3-7-12.3Z"></path>
+                  </svg>
+                </span>
+                <span class="session-main">
+                  <span class="session-title">Drenagem Linfática Manual</span>
+                  <span class="session-desc">Toques leves e contínuos para reduzir retenção de líquidos e sensação de cansaço nas pernas.</span>
+                </span>
+                <span class="session-meta">60 min · Método suave</span>
+                <span class="session-action">Consultar &#8599;</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="session-row" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Quero%20saber%20sobre%20Massagem%20Relaxante%20Pedras%20Quentes." target="_blank" rel="noopener noreferrer">
+                <span class="session-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                  </svg>
+                </span>
+                <span class="session-main">
+                  <span class="session-title">Massagem Relaxante Pedras Quentes</span>
+                  <span class="session-desc">Calor terapêutico, respiração guiada e óleos essenciais naturais para desacelerar.</span>
+                </span>
+                <span class="session-meta">60 min · Aromaterapia</span>
+                <span class="session-action">Consultar &#8599;</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="session-row" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Quero%20agendar%20Aula%20Experimental%20%2B%20Avalia%C3%A7%C3%A3o%20Postural." target="_blank" rel="noopener noreferrer">
+                <span class="session-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3v3"></path>
+                    <path d="M12 18v3"></path>
+                    <path d="m4.9 4.9 2.1 2.1"></path>
+                    <path d="m17 17 2.1 2.1"></path>
+                    <path d="M3 12h3"></path>
+                    <path d="M18 12h3"></path>
+                    <circle cx="12" cy="12" r="4"></circle>
+                  </svg>
+                </span>
+                <span class="session-main">
+                  <span class="session-title">Aula Experimental + Avaliação Postural</span>
+                  <span class="session-desc">Mapeamento inicial de mobilidade e primeira prática orientada para montar seu plano.</span>
+                </span>
+                <span class="session-meta">50 min · Primeira visita</span>
+                <span class="session-action">Agendar &#8599;</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pré-agendamento rápido sem CRUD -->
+    <section class="section section--defer" id="agendar" aria-labelledby="builder-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Pré-agendamento</span>
+          <h2 id="builder-heading">Monte sua mensagem em dois toques</h2>
+          <p class="section-sub">Nada fica salvo no site. Ao tocar no botão, o WhatsApp abre com o pedido pronto para enviar.</p>
+        </div>
+
+        <div class="builder-grid">
+          <div class="glass-card builder-card">
+            <fieldset class="chip-group">
+              <legend>Qual sessão você procura?</legend>
+              <div class="chip-list">
+                <button type="button" class="chip is-selected" data-group="service" data-value="Pilates Clínico em Aparelhos" aria-pressed="true">Pilates Clínico</button>
+                <button type="button" class="chip" data-group="service" data-value="Liberação Miofascial & Recovery" aria-pressed="false">Recovery</button>
+                <button type="button" class="chip" data-group="service" data-value="Drenagem Linfática Manual" aria-pressed="false">Drenagem</button>
+                <button type="button" class="chip" data-group="service" data-value="Massagem Pedras Quentes" aria-pressed="false">Pedras Quentes</button>
+                <button type="button" class="chip" data-group="service" data-value="Aula Experimental + Avaliação" aria-pressed="false">Experimental</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="chip-group">
+              <legend>Melhor período</legend>
+              <div class="chip-list">
+                <button type="button" class="chip is-selected" data-group="period" data-value="Manhã (07h às 12h)" aria-pressed="true">Manhã</button>
+                <button type="button" class="chip" data-group="period" data-value="Tarde (13h às 17h)" aria-pressed="false">Tarde</button>
+                <button type="button" class="chip" data-group="period" data-value="Noite (17h às 20h)" aria-pressed="false">Noite</button>
+                <button type="button" class="chip" data-group="period" data-value="Sábado pela manhã" aria-pressed="false">Sábado</button>
+              </div>
+            </fieldset>
+
+            <div class="chip-group">
+              <label class="field-label" for="wa-name">Seu nome (opcional)</label>
+              <input id="wa-name" class="glass-input" type="text" maxlength="60" placeholder="Ex.: Camila" autocomplete="given-name" />
+            </div>
+          </div>
+
+          <aside class="glass-elevated preview-card" aria-label="Prévia da mensagem para WhatsApp">
+            <div class="preview-head">
+              <span class="section-label">Prévia da conversa</span>
+              <span class="preview-tag">WhatsApp</span>
+            </div>
+            <p class="preview-message" id="wa-preview-text" aria-live="polite"></p>
+            <div class="preview-foot">
+              <a id="wa-builder-cta" class="btn btn--primary btn--block" href="https://wa.me/5521999990000" target="_blank" rel="noopener noreferrer">
+                Abrir no WhatsApp
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+              <p class="preview-note">Sem cadastro, sem formulário longo, zero dados armazenados.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section section--defer" id="depoimentos" aria-labelledby="quotes-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Avaliações</span>
+          <h2 id="quotes-heading">Quem pratica no Aura conta como se sente</h2>
+        </div>
+
+        <div class="quotes-grid">
+          <figure class="glass-card quote-card">
+            <blockquote>“Cheguei com dor lombar constante depois de trabalhar o dia inteiro sentada. Em um mês de pilates clínico já voltei a correr sem travar.”</blockquote>
+            <figcaption>
+              <strong>Mariana Costa</strong>
+              <span>Pilates Clínico · Ipanema</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card quote-card">
+            <blockquote>“Ambiente silencioso, luz agradável e profissionais que realmente corrigem cada movimento. Dá vontade de vir mesmo nos dias corridos.”</blockquote>
+            <figcaption>
+              <strong>Lucas Tavares</strong>
+              <span>Recovery &amp; Pilates · Leblon</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card quote-card">
+            <blockquote>“Agendei pelo WhatsApp em menos de um minuto. A drenagem é leve, pontual e saio com as pernas muito mais descansadas.”</blockquote>
+            <figcaption>
+              <strong>Fernanda Nogueira</strong>
+              <span>Drenagem Manual · Copacabana</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dúvidas Frequentes (Native <details>) -->
+    <section class="section section--defer" id="duvidas" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Dúvidas frequentes</span>
+          <h2 id="faq-heading">Informações rápidas antes da sua primeira visita</h2>
+        </div>
+
+        <div class="glass-card faq-panel">
+          <details class="faq-item" open>
+            <summary>Preciso ter experiência prévia com pilates?</summary>
+            <div class="faq-content">
+              <p>Não. Toda aluna e aluno começa pela aula experimental com avaliação postural, ajustando molas, amplitude e ritmo exatamente para o seu corpo.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quantas pessoas participam de cada horário?</summary>
+            <div class="faq-content">
+              <p>Trabalhamos exclusivamente com sessões individuais ou em dupla nos aparelhos, garantindo acompanhamento próximo durante os 50 minutos inteiros.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Posso emitir recibo para reembolso do plano de saúde?</summary>
+            <div class="faq-content">
+              <p>Sim. As sessões de pilates clínico e liberação miofascial contam com recibo de fisioterapia conforme as regras do seu convênio.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como funciona o cancelamento ou reagendamento?</summary>
+            <div class="faq-content">
+              <p>Basta avisar pelo WhatsApp com pelo menos 12 horas de antecedência que remarcamos sem custo dentro do mesmo mês.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização & Horários -->
+    <section class="section section--defer" id="contato" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="glass-card contact-card">
+          <span class="section-label">Localização</span>
+          <h2 id="contact-heading">Visite o estúdio em Ipanema</h2>
+
+          <dl class="info-list">
+            <div class="info-row">
+              <dt>Endereço</dt>
+              <dd>
+                <span>Rua Visconde de Pirajá, 414, sala 502</span>
+                <small>Ipanema, Rio de Janeiro · 3 min do metrô General Osório</small>
+                <a class="inline-link" href="https://maps.google.com/?q=Rua+Visconde+de+Piraj%C3%A1+414+Ipanema+Rio+de+Janeiro" target="_blank" rel="noopener noreferrer">Abrir no Google Maps &#8599;</a>
+              </dd>
+            </div>
+            <div class="info-row">
+              <dt>WhatsApp</dt>
+              <dd>
+                <a class="info-link" href="https://wa.me/5521999990000" target="_blank" rel="noopener noreferrer">(21) 99999-0000</a>
+                <small>Resposta rápida em horário comercial</small>
+              </dd>
+            </div>
+            <div class="info-row">
+              <dt>Instagram</dt>
+              <dd>
+                <a class="info-link" href="https://instagram.com/" target="_blank" rel="noopener noreferrer">@aurastudio.ipanema</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="glass-card contact-card">
+          <div class="hours-top">
+            <span class="section-label">Horários</span>
+            <span class="status-pill status-pill--sm">
+              <span class="status-dot" data-status-dot aria-hidden="true"></span>
+              <span data-live-status>Consulte horário</span>
+            </span>
+          </div>
+
+          <dl class="hours-list">
+            <div class="hours-row" data-days="1,2,3,4,5">
+              <dt>Segunda a sexta</dt>
+              <dd>07h às 20h</dd>
+            </div>
+            <div class="hours-row" data-days="6">
+              <dt>Sábado</dt>
+              <dd>08h às 14h</dd>
+            </div>
+            <div class="hours-row" data-days="0">
+              <dt>Domingo e feriados</dt>
+              <dd>Fechado</dd>
+            </div>
+          </dl>
+
+          <p class="hours-note">Atendimento com hora marcada. Chegue 10 minutos antes na primeira sessão.</p>
+
+          <a class="btn btn--primary btn--block" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Gostaria%20de%20consultar%20hor%C3%A1rios%20dispon%C3%ADveis." target="_blank" rel="noopener noreferrer">
+            Ver horários no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Aura Studio · Ipanema, RJ</span>
+      <span>Demo estática Atmospheric Glass (dados fictícios)</span>
+    </div>
+  </footer>
+
+  <!-- Mobile-only floating glass dock -->
+  <nav class="mobile-dock" aria-label="Ações rápidas">
+    <a class="btn btn--ghost" href="https://maps.google.com/?q=Rua+Visconde+de+Piraj%C3%A1+414+Ipanema+Rio+de+Janeiro" target="_blank" rel="noopener noreferrer">
+      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+      </svg>
+      Mapa
+    </a>
+    <a class="btn btn--primary" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Quero%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer">
+      WhatsApp
+      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 17 17 7"></path>
+        <path d="M7 7h10v10"></path>
+      </svg>
+    </a>
+  </nav>
+
+  <!-- Native Modal: Plans & Hours (Level 3 Elevated Glass) -->
+  <dialog class="glass-modal" id="dialog-plans" closedby="any" aria-labelledby="plans-title">
+    <div class="modal-head">
+      <h2 id="plans-title">Planos e horários</h2>
+      <form method="dialog">
+        <button type="submit" class="btn btn--ghost btn--sm" aria-label="Fechar janela">Fechar</button>
+      </form>
+    </div>
+
+    <div class="modal-body">
+      <div class="modal-group">
+        <h3>Sessões avulsas e pacotes</h3>
+        <ul class="plan-list">
+          <li><span>Aula experimental + avaliação</span><strong>R$ 120</strong></li>
+          <li><span>Pilates clínico (1x por semana · mês)</span><strong>R$ 490</strong></li>
+          <li><span>Pilates clínico (2x por semana · mês)</span><strong>R$ 860</strong></li>
+          <li><span>Liberação miofascial (50 min)</span><strong>R$ 210</strong></li>
+          <li><span>Drenagem linfática manual (60 min)</span><strong>R$ 220</strong></li>
+        </ul>
+      </div>
+
+      <div class="modal-group">
+        <h3>Funcionamento</h3>
+        <p class="modal-note">Segunda a sexta, 07h às 20h · Sábado, 08h às 14h · Rua Visconde de Pirajá, 414, sala 502, Ipanema.</p>
+      </div>
+
+      <a class="btn btn--primary btn--block" href="https://wa.me/5521999990000?text=Ol%C3%A1%2C%20Aura%20Studio!%20Vi%20os%20planos%20no%20site%20e%20quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener noreferrer">
+        Agendar experimental
+      </a>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
