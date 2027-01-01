@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Torra Viva, Torrefação e Café em Botafogo, Rio</title>
+  <meta name="description" content="Torrefação artesanal de grãos brasileiros e café de bairro em Botafogo. Cardápio da estação e pedidos diretos pelo WhatsApp." />
+  <meta name="theme-color" content="#140F0C" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Torra Viva, Torrefação e Café, Botafogo" />
+  <meta property="og:description" content="Experiência 2.5D com paralaxe em camadas. Grãos torrados toda semana em Botafogo, Rio de Janeiro." />
+  <meta property="og:image" content="https://rodrigolb28.github.io/clinica-lumina/torra-viva/assets/layers/s1-scene.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Lightweight Boot Loader (Beat-0 images only; hidden immediately on ?screenshot=1) -->
+  <div id="stage-loader" aria-live="polite">
+    <span class="loader-wordmark">Torra Viva</span>
+  </div>
+
+  <!-- Minimal Bar-Free Corner Header (hidden & inert at p = 0, revealed on scroll) -->
+  <header class="corner-header" id="corner-header" inert>
+    <a class="corner-brand" href="#topo" id="btn-back-top">Torra Viva</a>
+    <div class="corner-actions">
+      <button type="button" class="corner-btn corner-btn--ghost" id="btn-open-menu">Cardápio</button>
+      <button type="button" class="corner-btn corner-btn--wa" id="btn-open-wa">WhatsApp</button>
+    </div>
+  </header>
+
+  <!-- Fixed Full-Viewport 2.5D Stage -->
+  <div class="stage" id="stage" aria-hidden="false">
+    <div class="stage-canvas" id="stage-canvas">
+
+      <!-- SCENE 1: Cover (3 planes + Z-sandwiched monumental cover title) -->
+      <section class="scene scene--1" id="scene-1" aria-label="Abertura Torra Viva">
+        <img class="layer layer--scene" id="s1-scene" src="assets/layers/s1-scene.webp" width="1920" height="1080" fetchpriority="high" alt="Interior ensolarado da torrefação Torra Viva com torrador de latão à direita" />
+
+        <div class="cover-title-layer" id="s1-title">
+          <h1 class="cover-title">Torra Viva</h1>
+          <p class="cover-sub">Botafogo, Rio de Janeiro</p>
+        </div>
+
+        <img class="layer layer--mid" id="s1-mid" src="assets/layers/s1-mid.webp" width="1920" height="1080" fetchpriority="high" alt="Balcão de madeira com jarra preta fosca e xícara artesanal de cerâmica" />
+        <img class="layer layer--near" id="s1-near" src="assets/layers/s1-near.webp" width="1920" height="1080" alt="" aria-hidden="true" />
+      </section>
+
+      <!-- SCENE 2: Roasting (dark terracotta pocket upper-left) -->
+      <section class="scene scene--2" id="scene-2" aria-label="Torra artesanal">
+        <img class="layer layer--scene" id="s2-scene" src="assets/layers/s2-scene.webp" width="1920" height="1080" alt="Resfriador de latão com grãos arábica recém-torrados sobre bancada de madeira" />
+        <img class="layer layer--mid" id="s2-mid" src="assets/layers/s2-mid.webp" width="1920" height="1080" alt="Saca de juta com grãos torrados e concha de latão" />
+
+        <div class="beat-copy beat-copy--light beat-copy--left-top" id="s2-copy">
+          <h2>Torra pequena toda terça e sexta</h2>
+          <p>Compramos lotes sazonais direto de sítios em Minas e na Serra do Caparaó. O pacote chega na prateleira com a data exata em que saiu do tambor.</p>
+        </div>
+      </section>
+
+      <!-- SCENE 3: Pour-Over (bright limestone pocket upper-right) -->
+      <section class="scene scene--3" id="scene-3" aria-label="Métodos coados">
+        <img class="layer layer--scene" id="s3-scene" src="assets/layers/s3-scene.webp" width="1920" height="1080" alt="Mãos preparando café coado em cerâmica com chaleira preta bico de ganso" />
+        <img class="layer layer--mid" id="s3-mid" src="assets/layers/s3-mid.webp" width="1920" height="1080" alt="Xícara artesanal de grés creme em primeiro plano" />
+
+        <div class="beat-copy beat-copy--dark beat-copy--right-top" id="s3-copy">
+          <h2>Água na medida e extração limpa</h2>
+          <p>Coado no V60 ou Kalita, espresso duplo bem tirado ou cold brew de 18 horas. Cada método revela o doce natural do grão sem precisar de açúcar.</p>
+        </div>
+      </section>
+
+      <!-- SCENE 4: Courtyard (bright warm lime-plaster pocket left) -->
+      <section class="scene scene--4" id="scene-4" aria-label="Pátio da manhã">
+        <img class="layer layer--scene" id="s4-scene" src="assets/layers/s4-scene.webp" width="1920" height="1080" alt="Pátio ensolarado com mesas de madeira e piso de terracota" />
+        <img class="layer layer--near" id="s4-near" src="assets/layers/s4-near.webp" width="1920" height="1080" alt="" aria-hidden="true" />
+
+        <div class="beat-copy beat-copy--dark beat-copy--left-mid" id="s4-copy">
+          <h2>Mesa no sol da manhã, sem pressa</h2>
+          <p>Pão de fermentação natural assado cedo, bolo de laranja ainda morno e sombra de palmeira no pátio dos fundos. Aberto para trabalhar ou conversar.</p>
+        </div>
+      </section>
+
+      <!-- SCENE 5: Twilight Finale (deep dark espresso pocket left) -->
+      <section class="scene scene--5" id="scene-5" aria-label="Visite ou peça pelo WhatsApp">
+        <img class="layer layer--scene" id="s5-scene" src="assets/layers/s5-scene.webp" width="1920" height="1080" alt="Estantes iluminadas ao entardecer com pacotes de café em papel kraft e xícaras de cerâmica" />
+        <img class="layer layer--near s5-leaf" id="s5-near" src="assets/layers/s1-near.webp" width="1920" height="1080" alt="" aria-hidden="true" />
+
+        <div class="beat-copy beat-copy--light beat-copy--finale" id="s5-copy">
+          <h2>Passe para um café ou peça seus grãos</h2>
+          <p>Rua Voluntários da Pátria, 240, fundos, Botafogo. Terça a domingo, das 8h às 19h. Grãos moídos na hora para o seu método.</p>
+          <div class="finale-actions">
+            <button type="button" class="cta-btn cta-btn--wa" id="btn-finale-wa">Pedir no WhatsApp</button>
+            <button type="button" class="cta-btn cta-btn--light" id="btn-finale-menu">Ver cardápio</button>
+          </div>
+          <p class="finale-credit">Demo 2.5D demonstrativa sem backend (número de WhatsApp fictício).</p>
+        </div>
+      </section>
+
+      <!-- ONE-WAY PHYSICAL TRANSITION WIPES -->
+      <img class="wipe" id="w1-col" src="assets/layers/w1-col.webp" width="1920" height="1080" alt="" aria-hidden="true" />
+      <img class="wipe" id="w2-beam" src="assets/layers/w2-beam.webp" width="1920" height="1080" alt="" aria-hidden="true" />
+      <img class="wipe wipe--shutter" id="w3-left" src="assets/layers/w3-left.webp" width="960" height="1080" alt="" aria-hidden="true" />
+      <img class="wipe wipe--shutter" id="w3-right" src="assets/layers/w3-right.webp" width="960" height="1080" alt="" aria-hidden="true" />
+    </div>
+
+    <!-- Subtle Vertical Progress Rail -->
+    <div class="progress-rail" aria-hidden="true">
+      <div class="progress-rail__fill" id="progress-fill"></div>
+    </div>
+  </div>
+
+  <!-- Scroll Spacer Driving Progress p = 0..1 -->
+  <div id="scroll-track" aria-hidden="true"></div>
+  <div id="topo"></div>
+
+  <!-- Native Modal: Seasonal Menu -->
+  <dialog class="modal" id="dialog-menu" aria-labelledby="menu-title">
+    <div class="modal__head">
+      <h2 id="menu-title">Cardápio da estação</h2>
+      <button type="button" class="modal__close" data-close-dialog aria-label="Fechar cardápio">Fechar</button>
+    </div>
+    <div class="modal__body">
+      <div class="menu-group">
+        <h3>Coados e Espresso</h3>
+        <ul class="menu-list">
+          <li><span>Coado V60 ou Kalita</span><span>R$ 16</span></li>
+          <li><span>Espresso duplo</span><span>R$ 11</span></li>
+          <li><span>Flat White ou Cappuccino</span><span>R$ 18</span></li>
+          <li><span>Cold Brew 18h</span><span>R$ 17</span></li>
+        </ul>
+      </div>
+      <div class="menu-group">
+        <h3>Padaria da casa</h3>
+        <ul class="menu-list">
+          <li><span>Pão de fermentação natural na chapa</span><span>R$ 15</span></li>
+          <li><span>Croissant de manteiga</span><span>R$ 16</span></li>
+          <li><span>Fatia de bolo de laranja com amêndoa</span><span>R$ 14</span></li>
+        </ul>
+      </div>
+      <div class="menu-group">
+        <h3>Grãos Torra Viva (250g)</h3>
+        <ul class="menu-list">
+          <li><span>Caparaó Catuaí Vermelho (caramelo e laranja)</span><span>R$ 54</span></li>
+          <li><span>Sul de Minas Bourbon (chocolate e castanha)</span><span>R$ 49</span></li>
+          <li><span>Blend da Casa (para espresso e moka)</span><span>R$ 46</span></li>
+        </ul>
+      </div>
+      <button type="button" class="cta-btn cta-btn--wa cta-btn--block" id="btn-menu-to-wa">Encomendar pelo WhatsApp</button>
+    </div>
+  </dialog>
+
+  <!-- Native Modal: Zero-CRUD WhatsApp Order Slip -->
+  <dialog class="modal" id="dialog-whatsapp" aria-labelledby="wa-title">
+    <div class="modal__head">
+      <h2 id="wa-title">Pedido rápido no WhatsApp</h2>
+      <button type="button" class="modal__close" data-close-dialog aria-label="Fechar pedido">Fechar</button>
+    </div>
+    <div class="modal__body">
+      <p class="modal__lead">Escolha o que precisa e abra a conversa já preenchida. Nenhum dado fica salvo no site.</p>
+
+      <fieldset class="slip-group">
+        <legend>Assunto</legend>
+        <div class="slip-options">
+          <button type="button" class="slip-chip is-selected" data-group="item" data-value="Pacote de grãos 250g" aria-pressed="true">Pacote de grãos 250g</button>
+          <button type="button" class="slip-chip" data-group="item" data-value="Mesa no pátio" aria-pressed="false">Mesa no pátio</button>
+          <button type="button" class="slip-chip" data-group="item" data-value="Caixa de café da manhã" aria-pressed="false">Caixa de café da manhã</button>
+          <button type="button" class="slip-chip" data-group="item" data-value="Assinatura mensal" aria-pressed="false">Assinatura mensal</button>
+        </div>
+      </fieldset>
+
+      <fieldset class="slip-group">
+        <legend>Retirada ou visita</legend>
+        <div class="slip-options">
+          <button type="button" class="slip-chip is-selected" data-group="period" data-value="Manhã (8h às 12h)" aria-pressed="true">Manhã</button>
+          <button type="button" class="slip-chip" data-group="period" data-value="Tarde (13h às 18h)" aria-pressed="false">Tarde</button>
+          <button type="button" class="slip-chip" data-group="period" data-value="Sábado" aria-pressed="false">Sábado</button>
+        </div>
+      </fieldset>
+
+      <div class="slip-group">
+        <label class="slip-label" for="wa-name">Seu nome (opcional)</label>
+        <input type="text" id="wa-name" class="slip-input" maxlength="60" placeholder="Ex.: Sofia" autocomplete="given-name" />
+      </div>
+
+      <div class="slip-preview">
+        <span class="slip-preview__label">Prévia</span>
+        <p id="wa-preview-msg"></p>
+      </div>
+
+      <a id="wa-send-link" class="cta-btn cta-btn--wa cta-btn--block" href="https://wa.me/5521999990000" target="_blank" rel="noopener noreferrer">Abrir conversa no WhatsApp</a>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
