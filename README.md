@@ -15,18 +15,20 @@ Para pequenos negócios locais (clínicas, barbearias, oficinas, pet shops, sal�
 
 ```text
 b2b-sites/
-├── DESIGN_RULES.md      # Regras anti-slop (manter estética editorial em novos clientes)
+├── DESIGN.md            # Sistema de design raiz (spec DESIGN.md + tokens YAML + anti-slop)
 ├── templates/           # Esqueleto único (HTML5 + CSS por linhas/hairline + JS < 4 KB)
 │   ├── index.html
 │   ├── styles.css
 │   └── app.js
-├── clients/             # 1 pasta por cliente/demo (só JSON + fotos)
-│   ├── clinica-lumina/  # Demo 1: tema claro editorial (Odontologia & Harmonização)
-│   └── barbearia-nobre/ # Demo 2: tema escuro artesanal (prova de reuso em 5 min)
+├── clients/             # 1 pasta por cliente/demo (DESIGN.md visual + config.json conteúdo + fotos)
+│   ├── clinica-lumina/  # Demo 1: Mineral Editorial (tema claro)
+│   └── barbearia-nobre/ # Demo 2: Archival Charcoal (tema escuro)
 ├── scripts/
+│   ├── design-md.mjs    # Parser YAML + resolvedor {ref} + check WCAG AA 4.5:1
 │   └── build.mjs        # Gerador zero-dependência (Node.js puro)
 ├── cloudflare.config.ts # Config pronto para Cloudflare Workers Static Assets (`cf`)
-└── dist/                # Saída estática pronta para subir
+├── docs/                # Publicação GitHub Pages (main /docs)
+└── dist/                # Saída estática compilada
 ```
 
 ## Como adaptar para um novo estabelecimento (5 minutos)
@@ -35,12 +37,12 @@ b2b-sites/
    ```bash
    cp -r clients/clinica-lumina clients/nome-do-cliente
    ```
-2. Edite `clients/nome-do-cliente/config.json`:
-   - Nome, monograma, endereço, horários, link do Google Maps e **número real do WhatsApp** (`55DD9XXXXXXXX`).
-   - Cores/fontes no bloco `theme` (claro ou escuro — o mesmo CSS se adapta).
-   - Serviços, opções do montador de mensagem, depoimentos e perguntas frequentes.
-3. Troque as imagens em `clients/nome-do-cliente/assets/`.
-4. Gere o site:
+2. Edite `clients/nome-do-cliente/DESIGN.md` (opcional, se quiser paleta/fontes/motion próprios — o build valida contraste `WCAG AA ≥ 4.5:1` automaticamente).
+3. Edite `clients/nome-do-cliente/config.json` (apenas dados e texto do negócio):
+   - Nome, endereço, horários, link do Google Maps e **número real do WhatsApp** (`55DD9XXXXXXXX`).
+   - Serviços, opções da ficha de envio, depoimentos e perguntas frequentes.
+4. Troque as imagens em `clients/nome-do-cliente/assets/`.
+5. Gere o site:
    ```bash
    node scripts/build.mjs nome-do-cliente
    ```

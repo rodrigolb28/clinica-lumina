@@ -7,26 +7,6 @@
     "description": "Corte masculino, barba na navalha com toalha quente e hora marcada em Copacabana. Reserve direto pelo WhatsApp.",
     "siteUrl": "https://rodrigolb28.github.io/clinica-lumina/barbearia"
   },
-  "theme": {
-    "mode": "dark",
-    "bg": "#111110",
-    "bgAlt": "#181715",
-    "surface": "#1F1E1B",
-    "ink": "#ECE7DD",
-    "inkSoft": "#BDB6A9",
-    "muted": "#948D81",
-    "line": "#2E2C27",
-    "accent": "#C97E4D",
-    "accentContrast": "#111110",
-    "wa": "#1E7345",
-    "waHover": "#175C36",
-    "waInk": "#FFFFFF",
-    "fontDisplay": "'Instrument Serif', Georgia, serif",
-    "fontBody": "'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif",
-    "fontMono": "'IBM Plex Mono', ui-monospace, monospace",
-    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap",
-    "radius": "3px"
-  },
   "brand": {
     "wordmark": "Nobre",
     "name": "Barbearia Nobre"

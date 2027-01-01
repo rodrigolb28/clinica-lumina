@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadDesignMd } from './design-md.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -106,28 +107,6 @@ function buildSchema(cfg) {
   return JSON.stringify(obj, null, 2);
 }
 
-function buildThemeCss(theme = {}) {
-  const vars = [
-    ['--bg', theme.bg],
-    ['--bg-alt', theme.bgAlt],
-    ['--surface', theme.surface],
-    ['--ink', theme.ink],
-    ['--ink-soft', theme.inkSoft],
-    ['--muted', theme.muted],
-    ['--line', theme.line],
-    ['--accent', theme.accent],
-    ['--accent-contrast', theme.accentContrast],
-    ['--wa', theme.wa || '#1B6B40'],
-    ['--wa-hover', theme.waHover || '#145532'],
-    ['--wa-ink', theme.waInk || '#FFFFFF'],
-    ['--font-display', theme.fontDisplay],
-    ['--font-body', theme.fontBody],
-    ['--font-mono', theme.fontMono || "'IBM Plex Mono', ui-monospace, monospace"],
-    ['--radius', theme.radius || '3px'],
-  ].filter(([, v]) => Boolean(v));
-  return `:root {\n${vars.map(([k, v]) => `  ${k}: ${v};`).join('\n')}\n}`;
-}
-
 function buildClient(slug) {
   const clientDir = path.join(CLIENTS_DIR, slug);
   const configPath = path.join(clientDir, 'config.json');
@@ -135,6 +114,9 @@ function buildClient(slug) {
     throw new Error(`Configuração não encontrada: ${configPath}`);
   }
   const cfg = JSON.parse(fs.readFileSync(configPath, 'utf8'));
+  const clientDesignPath = path.join(clientDir, 'DESIGN.md');
+  const designPath = fs.existsSync(clientDesignPath) ? clientDesignPath : path.join(ROOT, 'DESIGN.md');
+  const design = loadDesignMd(designPath);
   const outDir = path.join(DIST_DIR, slug);
 
   fs.rmSync(outDir, { recursive: true, force: true });
@@ -242,13 +224,13 @@ function buildClient(slug) {
   const template = fs.readFileSync(path.join(TEMPLATES_DIR, 'index.html'), 'utf8');
   const replacements = {
     '{{LANG}}': esc(cfg.seo.lang || 'pt-BR'),
-    '{{COLOR_SCHEME}}': esc(cfg.theme?.mode || 'light'),
+    '{{COLOR_SCHEME}}': esc(design.colorScheme),
     '{{TITLE}}': esc(cfg.seo.title),
     '{{DESCRIPTION}}': esc(cfg.seo.description),
-    '{{THEME_COLOR}}': esc(cfg.theme?.bg || '#F4F2EC'),
-    '{{GOOGLE_FONTS_URL}}': esc(cfg.theme?.googleFontsUrl || ''),
+    '{{THEME_COLOR}}': esc(design.themeColor),
+    '{{GOOGLE_FONTS_URL}}': esc(design.googleFontsUrl),
     '{{OG_IMAGE_TAG}}': ogImageTag,
-    '{{THEME_CSS}}': buildThemeCss(cfg.theme),
+    '{{THEME_CSS}}': design.cssBlock,
     '{{JSON_LD}}': buildSchema(cfg),
     '{{RUNTIME_JSON}}': safeRuntimeJson,
     '{{DEMO_BANNER}}': cfg.demoNote
@@ -323,7 +305,7 @@ function buildClient(slug) {
   }
 
   fs.writeFileSync(path.join(outDir, 'index.html'), html);
-  return outDir;
+  return { outDir, design };
 }
 
 const args = process.argv.slice(2);
@@ -332,6 +314,8 @@ const slugs = args.includes('--all') || args.length === 0
   : args;
 
 for (const slug of slugs) {
-  const out = buildClient(slug);
-  console.log(`Built ${slug} -> ${out}`);
+  const { outDir, design } = buildClient(slug);
+  const summary = design.contrastChecks.map((c) => `${c.label}=${c.ratio}:1`).join(', ');
+  console.log(`Built ${slug} [${design.name}] -> ${outDir}`);
+  console.log(`  WCAG AA contrast OK: ${summary}`);
 }

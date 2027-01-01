@@ -7,26 +7,6 @@
     "description": "Odontologia clínica, estética e harmonização facial em Botafogo. Atendimento com hora marcada e agendamento direto pelo WhatsApp.",
     "siteUrl": "https://rodrigolb28.github.io/clinica-lumina"
   },
-  "theme": {
-    "mode": "light",
-    "bg": "#F4F2EC",
-    "bgAlt": "#EAE6DC",
-    "surface": "#FAF8F4",
-    "ink": "#161614",
-    "inkSoft": "#4B4942",
-    "muted": "#6B685F",
-    "line": "#D3CEC1",
-    "accent": "#2C3A34",
-    "accentContrast": "#F4F2EC",
-    "wa": "#1B6B40",
-    "waHover": "#145432",
-    "waInk": "#FFFFFF",
-    "fontDisplay": "'Instrument Serif', Georgia, serif",
-    "fontBody": "'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif",
-    "fontMono": "'IBM Plex Mono', ui-monospace, monospace",
-    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap",
-    "radius": "3px"
-  },
   "brand": {
     "wordmark": "Lumina",
     "name": "Clínica Lumina"

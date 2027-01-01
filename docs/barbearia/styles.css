@@ -168,7 +168,7 @@ section[id] {
 
 .nav a {
   padding-block: 0.2rem;
-  transition: color 0.15s ease;
+  transition: color var(--motion-fast) var(--motion-ease);
 }
 
 .nav a:hover,
@@ -220,7 +220,11 @@ section[id] {
   letter-spacing: 0.005em;
   cursor: pointer;
   white-space: nowrap;
-  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+  transition: background-color var(--motion-fast) var(--motion-ease), border-color var(--motion-fast) var(--motion-ease), color var(--motion-fast) var(--motion-ease), transform var(--motion-fast) var(--motion-ease);
+}
+
+.btn:active {
+  transform: translateY(1px);
 }
 
 .btn:focus-visible {
@@ -256,7 +260,7 @@ section[id] {
   color: var(--ink);
   border-bottom: 1px solid currentColor;
   padding-bottom: 0.15rem;
-  transition: opacity 0.15s ease;
+  transition: opacity var(--motion-fast) var(--motion-ease);
 }
 
 .inline-link:hover {
@@ -326,7 +330,7 @@ section[id] {
   max-height: 600px;
   width: 100%;
   overflow: hidden;
-  border-radius: 2px;
+  border-radius: var(--radius-photo);
   background: var(--bg-alt);
 }
 
@@ -455,7 +459,7 @@ section[id] {
   align-items: baseline;
   gap: 1rem 1.75rem;
   padding: 1.4rem 0.5rem;
-  transition: background-color 0.16s ease;
+  transition: background-color var(--motion-fast) var(--motion-ease);
 }
 
 .service-row__link:hover {
@@ -558,7 +562,11 @@ section[id] {
   color: var(--ink-soft);
   font-size: 0.86rem;
   cursor: pointer;
-  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+  transition: background-color var(--motion-fast) var(--motion-ease), border-color var(--motion-fast) var(--motion-ease), color var(--motion-fast) var(--motion-ease), transform var(--motion-fast) var(--motion-ease);
+}
+
+.option-btn:active {
+  transform: translateY(1px);
 }
 
 .option-btn:hover {
@@ -649,7 +657,7 @@ section[id] {
 .about-frame-primary {
   aspect-ratio: 3 / 4;
   overflow: hidden;
-  border-radius: 2px;
+  border-radius: var(--radius-photo);
   background: var(--bg-alt);
 }
 
@@ -693,7 +701,7 @@ section[id] {
 .about-frame-secondary {
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  border-radius: 2px;
+  border-radius: var(--radius-photo);
   background: var(--bg-alt);
 }
 
@@ -875,8 +883,8 @@ section[id] {
 @media (prefers-reduced-motion: no-preference) {
   .faq-row::details-content {
     transition: block-size, content-visibility, display;
-    transition-duration: 0.28s;
-    transition-timing-function: ease-in-out;
+    transition-duration: var(--motion-standard);
+    transition-timing-function: var(--motion-ease);
     transition-behavior: allow-discrete;
   }
 }
